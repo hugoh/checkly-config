@@ -125,7 +125,7 @@
 
     "bare-stream": ["bare-stream@2.13.4", "", { "dependencies": { "b4a": "^1.8.1", "streamx": "^2.25.0", "teex": "^1.0.1" }, "peerDependencies": { "bare-abort-controller": "*", "bare-buffer": "*", "bare-events": "*" }, "optionalPeers": ["bare-abort-controller", "bare-buffer", "bare-events"] }, "sha512-PcrQ8lVLbiJscNm1Kez+Yp4Gy4AHGcN1lzwjvf5NybWen7VvEgUfyfnXYJ2zNqWnzOfCb1Abq6lH8ti0syQszA=="],
 
-    "bare-url": ["bare-url@2.6.0", "", { "dependencies": { "bare-buffer": "^3.0.0", "bare-path": "^3.0.0" } }, "sha512-9wIg3AZclU+4ZW+SWNr1PFKWQf07RgY5BuVulMo2Ycbi+rQ7ZsAtRwTHu/o/0i2wkqVhiw7KifMMPZeoHt2uyQ=="],
+    "bare-url": ["bare-url@2.7.0", "", { "dependencies": { "bare-buffer": "^3.0.0", "bare-path": "^3.0.0" } }, "sha512-48b3W9LRAceBrmsMr5IbSyC1MedLDfhOUOmpnBhCBNCPskfFf+2Ruo0uGn17BxfLTjBavg4bfAOZKRXWRAF1gg=="],
 
     "base64-js": ["base64-js@1.5.1", "", {}, "sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA=="],
 
@@ -147,7 +147,7 @@
 
     "chalk": ["chalk@6.0.1", "", {}, "sha512-/Ce6KNm3vIbWdMlNna6RVIZ/ICQxnJxCicet5LBKK9ZffBkqzDw0xh9EiKSljdRtiIQ1S1z4YgcscUUGzNCWrA=="],
 
-    "checkly": ["checkly@10.6.0", "", { "dependencies": { "@oclif/core": "^5.1.12", "@oclif/plugin-help": "^7.0.10", "@oclif/plugin-warn-if-update-available": "^4.0.5", "acorn": "^8.19.0", "acorn-walk": "^8.3.5", "archiver": "^8.0.0", "ast-types": "^0.16.3", "axios": "^1.21.1", "chalk": "^6.0.1", "ci-info": "^4.5.0", "conf": "^15.1.0", "debug": "^4.4.3", "dotenv": "^18.0.10", "execa": "^10.2.1", "git-repo-info": "^2.1.1", "glob": "^14.0.6", "http-proxy-agent": "^9.1.0", "https-proxy-agent": "^9.1.0", "indent-string": "^6.0.0", "jiti": "^2.7.0", "json-stream-stringify": "^3.1.7", "json5": "^2.2.3", "jwt-decode": "^4.0.0", "log-symbols": "^7.0.1", "luxon": "^3.7.2", "minimatch": "^11.0.9", "mqtt": "^5.16.1", "open": "^11.0.4", "oxc-parser": "0.160.0", "p-queue": "^10.0.0", "prompts": "^2.4.2", "proxy-from-env": "^2.1.0", "recast": "^0.24.3", "semver": "^7.8.6", "socks-proxy-agent": "^10.1.0", "string-width": "^9.0.0", "uuid": "^14.0.3", "yaml": "^2.9.1" }, "bin": { "checkly": "bin/run.cjs" } }, "sha512-G++CQP5g0UWVQjbkIYYko9FF3HIop0Z5TkiuN2eQyojimbcHRKvlliZ9wkIMx5FGEjEbvLiv+8Ljh4B54uhsKg=="],
+    "checkly": ["checkly@10.7.0", "", { "dependencies": { "@oclif/core": "^5.1.12", "@oclif/plugin-help": "^7.0.10", "@oclif/plugin-warn-if-update-available": "^4.0.5", "acorn": "^8.19.0", "acorn-walk": "^8.3.5", "archiver": "^8.0.0", "ast-types": "^0.16.3", "axios": "^1.21.1", "chalk": "^6.0.1", "ci-info": "^4.5.0", "conf": "^15.1.0", "debug": "^4.4.3", "dotenv": "^18.0.10", "execa": "^10.2.1", "git-repo-info": "^2.1.1", "glob": "^14.0.6", "http-proxy-agent": "^9.1.0", "https-proxy-agent": "^9.1.0", "indent-string": "^6.0.0", "jiti": "^2.7.0", "json-stream-stringify": "^3.1.7", "json5": "^2.2.3", "jwt-decode": "^4.0.0", "log-symbols": "^7.0.1", "luxon": "^3.7.2", "minimatch": "^11.0.9", "mqtt": "^5.16.1", "open": "^11.0.4", "oxc-parser": "0.160.0", "p-queue": "^10.0.0", "prompts": "^2.4.2", "proxy-from-env": "^2.1.0", "recast": "^0.24.3", "semver": "^7.8.6", "socks-proxy-agent": "^10.1.0", "string-width": "^9.0.0", "uuid": "^14.0.3", "yaml": "^2.9.1" }, "bin": { "checkly": "bin/run.cjs" } }, "sha512-Iqp6z9UoahcTwdg42i+eUoMu7RTONfgfcc3Auy4TGxAIGatRwXbJU5O6YZ446eKze+Odq5bc4fIOu3VTOzIaZA=="],
 
     "ci-info": ["ci-info@4.5.0", "", {}, "sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw=="],
 
