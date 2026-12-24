@@ -1,6 +1,6 @@
 [tools]
 bun = "1.4.5"
-hk = "2.16.0"
+hk = "2.17.0"
 "npm:typescript" = "7.0.2"
 jactionlint = "2.7.1"
 pinact = "5.0.2"
